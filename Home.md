@@ -1,6 +1,11 @@
 ### Welcome to the React-ThreeJS-Boilerplate wiki!
-**Contents**
-1. Guide
-2. Boilerplate sturcture
-3. API
-4. Examples
+# Contents
+1. [Guide](#Guide)
+3. [Example](#Example)
+
+# Guide
+1. Getting Started
+2. Structure
+3. How to use 
+
+# Example
