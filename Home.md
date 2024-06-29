@@ -5,7 +5,7 @@
 
 # Guide
 1. [[Getting Started|Getting Started]]
-2. Structure
+2. [[Structure|Structure]]
 3. How to use 
 
 # Example
