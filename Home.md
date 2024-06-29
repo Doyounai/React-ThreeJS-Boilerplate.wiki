@@ -4,7 +4,7 @@
 3. [Example](#Example)
 
 # Guide
-1. Getting Started
+1. [[Getting Started|Getting Started]]
 2. Structure
 3. How to use 
 
