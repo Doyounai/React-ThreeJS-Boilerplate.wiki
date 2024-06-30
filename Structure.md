@@ -29,3 +29,8 @@ In `core/app/index.tsx`, you will find a React app that contains your domains.
 # Frontend
 
 "Frontend" is primarily what you work with. It contains domains for creating elements like pages. Additionally, it has a global scope for pushing items used across multiple domains.
+
+# Type
+
+"Types" is a folder where you can define global types that you can use throughout the project.
+
