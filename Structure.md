@@ -18,3 +18,14 @@ This Boiler-Plate structify in from of
   </li>
   <li>type</li>
 </ul>
+
+# Core
+In "Core" folder  is where you launch a primary application or initialize middleware.
+
+**React APP**
+
+In `core/app/index.tsx`, you will find a React app that contains your domains.
+
+# Frontend
+
+"Frontend" is primarily what you work with. It contains domains for creating elements like pages. Additionally, it has a global scope for pushing items used across multiple domains.
